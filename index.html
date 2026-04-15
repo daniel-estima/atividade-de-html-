@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vídeo com Hover</title>
+    <style>
+       
+        video {
+            cursor: pointer;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            transition: transform 0.3s;
+        }
+        video:hover {
+            transform: scale(1.02); 
+        }
+    </style>
+</head>
+<body>
+<center>
+    <h2>goku vs jiren</h2>
+
+    <video 
+        width="640" 
+        height="360" 
+        controls 
+        muted 
+        poster="capa-video.jpg"
+        onmouseover="this.play()" 
+        onmouseout="this.pause()">
+        
+        <source src="YTDown.com_YouTube_AMV-Dragon-Ball-Super-OST-Ultimate-Battl_Media_ewkafPicujg_001_1080p.mp4" type="video/mp4">
+        Seu navegador não suporta a tag de vídeo.
+    </video>
+</center>
+</body>
+</html>
